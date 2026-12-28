@@ -15,12 +15,6 @@ A deep learning project for real-time facial expression recognition using Convol
 
 This project explores the application of deep learning and computer vision to facial expression recognition. It integrates a convolutional neural network with OpenCV to detect faces and classify facial expressions from a live camera feed.
 
-## Project Background
-
-Developed in 2024 as a hands-on learning project, this implementation combines existing deep learning techniques and educational resources from GitHub, Kaggle, and YouTube.
-
-The project focuses on practical implementation, model training, and real-time computer vision integration rather than introducing a novel neural network architecture.
-
 ## Project Objectives
 
 - Explore convolutional neural networks for image classification.
