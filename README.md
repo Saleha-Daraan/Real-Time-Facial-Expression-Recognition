@@ -45,7 +45,4 @@ The project focuses on practical implementation, model training, and real-time c
 This project is intended for educational purposes. Facial expression predictions represent visual expression categories and should not be interpreted as reliable measurements of a person's internal emotional state.
 
 ## References & Acknowledgments
-
 This project draws on educational materials, tutorials, and existing implementations from the GitHub, Kaggle, and YouTube communities.
-
-Specific source references and applicable licenses are subject to further verification.
